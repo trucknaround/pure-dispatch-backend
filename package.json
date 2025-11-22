@@ -1,0 +1,11 @@
+{
+  "name": "pure-dispatch-backend",
+  "version": "1.0.0",
+  "description": "Backend proxy for Pure Dispatch ElevenLabs API",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
